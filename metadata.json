@@ -1,0 +1,6 @@
+{
+  "name": "HarmonyOS Debug Launcher",
+  "description": "Launcher bergaya HarmonyOS terbaru dengan mode debug interaktif, kustomisasi tema & ikon HD, dukungan PWA, serta generator proyek APK Android 16 (API 36).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
